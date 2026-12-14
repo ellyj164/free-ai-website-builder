@@ -150,6 +150,7 @@ More guides:
 - [AI website builder](https://tekservix.com/ai-website-builder?utm_source=github&utm_medium=referral&utm_campaign=website-builder)
 - [Website builder for small business](https://tekservix.com/website-builder-for-small-business?utm_source=github&utm_medium=referral&utm_campaign=website-builder)
 - [How to create a website](https://tekservix.com/how-to-create-a-website?utm_source=github&utm_medium=referral&utm_campaign=website-builder)
+- [How to create a website for your business for free (LinkedIn article)](https://www.linkedin.com/pulse/how-create-website-your-business-free-get-online-0iusf/)
 
 ---
 
